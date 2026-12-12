@@ -1,7 +1,26 @@
 {
   "model": "—",
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-12",
   "briefs": [
+    {
+      "date": "2026-12-12",
+      "weekday": "周六",
+      "issue": 186,
+      "time": "07:00 CST",
+      "tz": "America/New_York",
+      "session": "closed",
+      "closedReason": "weekend",
+      "metrics": [],
+      "signals": [],
+      "regime": {},
+      "priceSeries": {},
+      "factors": {},
+      "reviews": [],
+      "news": [],
+      "models": [],
+      "views": {},
+      "consensus": []
+    },
     {
       "date": "2026-12-11",
       "weekday": "周五",
