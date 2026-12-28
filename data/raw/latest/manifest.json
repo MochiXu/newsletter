@@ -1,6 +1,6 @@
 {
-  "pull_date": "2026-12-24",
-  "rows": 33258,
+  "pull_date": "2026-12-28",
+  "rows": 33249,
   "series": [
     "CPILFESL",
     "DFII10",
@@ -19,5 +19,5 @@
     "XAUUSD"
   ],
   "date_min": "2014-12-01",
-  "date_max": "2026-12-23"
+  "date_max": "2026-12-27"
 }
